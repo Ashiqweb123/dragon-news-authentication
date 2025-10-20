@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+a.active {
+  @apply bg-base-300;
+}
+* {
+  font-family: poppins;
+}
